@@ -56,7 +56,7 @@
 
 ## 5. Group Information (Group Number, Student Names & IDs)
 
-* **Group Number:** `[INSERT GROUP NUMBER HERE]`
+* **Group Number:** `[57]`
 
 | # | Student Name | Student ID | Assigned Design Pattern |
 | :--- | :--- | :--- | :--- |
