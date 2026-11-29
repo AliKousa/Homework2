@@ -41,17 +41,18 @@
 
 ## 4. Execution Example
 
-![Card Payment Scenario](screenshots/card_scenario-1.png)
-![Card Payment Scenario](screenshots/card_scenario-2.png)
-![Card Payment Scenario](screenshots/card_scenario-3.png)
+
+![Card Payment Scenario](screenshots/cardscenario-1.png)
+![Card Payment Scenario](screenshots/cardscenario-2.png)
+![Card Payment Scenario](screenshots/cardscenario-3.png)
 ![Cash On Delivery Scenario](screenshots/CashOnDelivery-1.png)
 ![Cash On Delivery Scenario](screenshots/CashOnDelivery-2.png)
 ![Cash On Delivery Scenario](screenshots/CashOnDelivery-3.png)
 ![Cash On Delivery Scenario](screenshots/CashOnDelivery-4.png)
-![PayPal Adapter Scenario](screenshots/paypal_scenario-1.png)
-![PayPal Adapter Scenario](screenshots/paypal_scenario-2.png)
-![PayPal Adapter Scenario](screenshots/paypal_scenario-3.png)
-![PayPal Adapter Scenario](screenshots/paypal_scenario-4.png)
+![PayPal Adapter Scenario](screenshots/paypalscenario-1.png)
+![PayPal Adapter Scenario](screenshots/paypalscenario-2.png)
+![PayPal Adapter Scenario](screenshots/paypalscenario-3.png)
+![PayPal Adapter Scenario](screenshots/paypalscenario-4.png)
 
 ## 5. Group Information (Group Number, Student Names & IDs)
 
